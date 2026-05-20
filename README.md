@@ -1,4 +1,3 @@
 # test-project
 
-hallöchen ich bin hier
-hdhdd
+code challenge
